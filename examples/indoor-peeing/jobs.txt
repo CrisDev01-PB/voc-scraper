@@ -1,0 +1,17 @@
+# Format: subreddit|query  (one per line, # = comment)
+# r/dogs (broad)
+dogs|dog suddenly peeing in the house
+dogs|dog peed in the house
+dogs|dog pees when alone
+dogs|dog pees when I come home
+# r/Dogtraining (training)
+Dogtraining|started peeing in the house
+Dogtraining|trained dog peeing in the house
+Dogtraining|potty trained dog regression
+# r/AskVet (medical)
+AskVet|dog suddenly peeing in the house
+AskVet|dog peeing in house out of nowhere
+AskVet|why does my dog pee in the house
+# r/puppy101 (excitement/submissive)
+puppy101|puppy pees when greeting
+puppy101|dog pees when excited

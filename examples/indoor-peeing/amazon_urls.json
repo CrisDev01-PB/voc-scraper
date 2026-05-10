@@ -1,0 +1,12 @@
+{
+  "products": [
+    {
+      "name": "Example Pet Belly Bands",
+      "url": "https://www.amazon.com/dp/B07EXAMPLE1"
+    },
+    {
+      "name": "Example Indoor Dog Pads",
+      "url": "https://www.amazon.com/dp/B07EXAMPLE2"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "angle_slug": "indoor-peeing",
+  "out_dir": "./voc/indoor-peeing",
+  "min_score": 10,
+  "min_comments": 5,
+  "max_threads_per_query": 15,
+  "throttle_sec": 4,
+  "queries": [
+    ["dogs", "dog suddenly peeing in the house"],
+    ["dogs", "dog peed in the house"],
+    ["dogs", "dog pees when alone"],
+    ["dogs", "dog pees when I come home"],
+    ["dogs", "dog pees when excited"],
+    ["dogs", "dog pees when scared"],
+    ["dogs", "dog marking in the house"],
+    ["dogs", "why does my dog pee in the house"],
+    ["Dogtraining", "started peeing in the house"],
+    ["Dogtraining", "trained dog peeing in the house"],
+    ["Dogtraining", "potty trained dog regression"],
+    ["Dogtraining", "dog peeing in house again"],
+    ["reactivedogs", "dog pees when alone"],
+    ["reactivedogs", "dog pees when scared"],
+    ["reactivedogs", "dog pees during thunder"],
+    ["AskVet", "dog suddenly peeing in the house"],
+    ["AskVet", "dog peeing in house out of nowhere"],
+    ["AskVet", "why does my dog pee in the house"],
+    ["puppy101", "puppy pees when greeting"],
+    ["puppy101", "dog pees when excited"]
+  ]
+}

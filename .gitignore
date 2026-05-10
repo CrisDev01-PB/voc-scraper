@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Outputs — never commit scraped data, only configs
+voc/
+**/threads/
+**/youtube/
+**/*.log
+**/progress.txt
+**/reddit_section.md
+**/reddit_section_filtered.md
+**/quora_section.md
+**/youtube_section.md
+**/amazon_section.md

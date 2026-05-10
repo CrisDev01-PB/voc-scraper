@@ -1,0 +1,11 @@
+# One regex per line. Title must match at least one to be kept.
+# Lines starting with # are ignored.
+pee
+peed
+peeing
+pees
+urinat
+marking
+potty
+accident
+house ?train
